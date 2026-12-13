@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Criar uma página estática compatível com GitHub Pages para revelar o resultado do amigo oculto de 11 participantes. Cada participante recebe um link individual cujo endereço não contém o nome sorteado. Depois do clique, a página revela o nome junto de uma animação divertida de Papai Noel extraída do vídeo fornecido pelo usuário.
+Criar uma página estática compatível com GitHub Pages para revelar o resultado do amigo oculto de 12 participantes. Cada participante recebe um link individual cujo endereço não contém o nome sorteado. Depois do clique, a página revela o nome junto de uma animação divertida de Papai Noel extraída do vídeo fornecido pelo usuário.
 
 ## Abordagem
 
@@ -20,7 +20,8 @@ Como o GitHub Pages entrega arquivos estáticos, alguém que inspecione o códig
 
 ## Sorteio e links
 
-- Os 11 participantes formam uma permutação: cada pessoa tira exatamente uma pessoa e cada nome aparece uma vez.
+- Os 12 participantes formam uma permutação: cada pessoa tira exatamente uma pessoa e cada nome aparece uma vez.
+- A lista atualizada inclui Janete (mãe da Gisele) e usa os nomes “Vitor” e “Vitor 🇺🇸” para distinguir os dois participantes chamados Vitor.
 - Ninguém tira a si próprio. Não há outras restrições de pares.
 - Cada link contém um código aleatório opaco, sem nome ou telefone. O código é único para cada participante.
 - A página mantém o mesmo resultado se o link for aberto novamente; não há estado de uso único em uma hospedagem estática.
@@ -36,10 +37,10 @@ Como o GitHub Pages entrega arquivos estáticos, alguém que inspecione o códig
 
 ## Critérios de conclusão
 
-1. Existem 11 códigos distintos e 11 links de revelação, sem nomes visíveis nos endereços.
+1. Existem 12 códigos distintos e 12 links de revelação, sem nomes visíveis nos endereços.
 2. O sorteio não contém auto-sorteio e usa cada participante uma única vez.
 3. A página revela um único resultado depois do clique e trata códigos inválidos com clareza.
 4. A página funciona em celular e computador, permite interação por teclado e reduz animações conforme a preferência do sistema.
 5. O Papai Noel é recortado do vídeo fornecido, o fundo claro conectado desaparece, as partes brancas do desenho permanecem visíveis e o quadro estático é usado para movimento reduzido.
-6. Há 11 links de WhatsApp, um por participante, com o link secreto correto pré-preenchido e nenhum telefone incluído nos arquivos publicados.
+6. Há 12 links de WhatsApp, um por participante, com o link secreto correto pré-preenchido e nenhum telefone incluído nos arquivos publicados.
 7. Nenhuma mensagem é enviada sem ação manual do usuário.
