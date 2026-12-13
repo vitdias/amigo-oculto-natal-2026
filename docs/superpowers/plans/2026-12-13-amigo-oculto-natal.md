@@ -2,15 +2,15 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Create a mobile friendly Christmas reveal page with 11 individual links and ready-to-send WhatsApp messages.
+**Goal:** Create a mobile friendly Christmas reveal page with 11 individual links and ready-to-send WhatsApp messages, then publish the page on GitHub Pages.
 
-**Architecture:** A vanilla static page in `site/` reads an opaque query code and reveals its mapped recipient only after a button click. A separate, gitignored local HTML file contains the phone numbers and prefilled WhatsApp links so those details never enter the published folder.
+**Architecture:** A vanilla static page in `site/` reads an opaque query code and reveals its mapped recipient only after a button click. The page contains no phone numbers. A separate, gitignored local HTML handout contains phones and prefilled WhatsApp links. A GitHub Actions workflow deploys only `site/` to GitHub Pages.
 
-**Tech Stack:** HTML, CSS, vanilla JavaScript, GitHub Pages, PowerShell for local file generation.
+**Tech Stack:** HTML, CSS, vanilla JavaScript, GitHub Actions, GitHub Pages.
 
 ---
 
-### Task 1: Build the reveal page
+### Task 1: Build the reveal page and draw
 
 **Files:**
 - Create: `site/index.html`
@@ -25,43 +25,30 @@ Create a Portuguese page with a semantic `<main>`, a Christmas greeting, a short
 
 Use a warm cream background, evergreen and cranberry accents, a comical reindeer-and-gift illustration made with inline CSS/HTML, gentle falling snow, and responsive spacing. Add a gift-opening and confetti reveal state. Under `@media (prefers-reduced-motion: reduce)`, remove continuous and transition animations while keeping the same content and controls.
 
-- [ ] **Step 3: Add query-code lookup and reveal behavior**
+- [ ] **Step 3: Freeze the one-to-one draw and reveal behavior**
 
-Store 11 entries in `app.js`, each with a unique cryptographically random URL-safe code and a drawn recipient name. Read `chave` with `URLSearchParams`; if it matches, keep the result hidden until the button is activated, then set the live result text and trigger the short animation. If it does not match, show the invalid-link message and hide the button and result. Do not store or expose participant phone numbers in `site/`.
+Use a Fisher–Yates shuffle and repeat until no participant is assigned themselves. Store each participant's drawn recipient with a separate cryptographically random URL-safe code in `site/app.js`. Read `chave` with `URLSearchParams`; keep a matching result hidden until the reveal button is activated, then set the live result text and trigger the short animation. An absent or invalid code shows the friendly error and no result. Do not put phone numbers in `site/`.
 
-### Task 2: Generate the draw and private WhatsApp links
+### Task 2: Prepare private WhatsApp handout and publish
 
 **Files:**
 - Create: `links-whatsapp.html` (local only)
-- Modify: `.gitignore`
-- Modify: `site/app.js`
-
-- [ ] **Step 1: Make one no-self-draw permutation**
-
-Shuffle the 11 participant names with Fisher–Yates and repeat until each participant differs from their assigned recipient. Freeze the resulting one-to-one mapping in `site/app.js`, then assign a separate random code to each participant. The result names must contain every participant exactly once.
-
-- [ ] **Step 2: Build the private WhatsApp handout**
-
-Create `links-whatsapp.html` outside `site/`. For each participant, show their name, a `wa.me` link using a digits-only international number, and a prefilled Portuguese message containing the public reveal URL plus that participant’s individual `?chave=` code. Use `55` for Brazilian numbers and `1` for Vitor Americano. Add `/links-whatsapp.html` to `.gitignore` before saving the file.
-
-- [ ] **Step 3: Keep only public files deployable**
-
-Make sure the Pages source directory is `site/`; keep names-to-phone-number data exclusively in the ignored handout generation step. No message is sent automatically: opening a WhatsApp link only opens a compose screen for the user to review and send.
-
-### Task 3: Document GitHub Pages setup and handoff
-
-**Files:**
+- Create: `.gitignore`
 - Create: `README.md`
-- Modify: `docs/superpowers/plans/2026-12-13-amigo-oculto-natal.md`
+- Create: `.github/workflows/deploy-pages.yml`
 
-- [ ] **Step 1: Document publication**
+- [ ] **Step 1: Create the private handout**
 
-Explain how to set GitHub Pages to deploy the `site/` directory from the selected branch, and how to open `links-whatsapp.html` locally after substituting the final Pages base URL. Clearly state that static-site source inspection can reveal the draw mapping.
+Create `links-whatsapp.html` outside `site/`. For each participant, show their name, a `wa.me` link using a digits-only international number, and a prefilled Portuguese message containing the public reveal URL `https://vitdias.github.io/amigo-oculto-natal-2026/` plus that participant's individual `?chave=` code. Use `55` for Brazilian numbers and `1` for Vitor Americano. Add `/links-whatsapp.html` to `.gitignore` before saving the file. The user opens each conversation and sends manually; no message is sent automatically.
 
-- [ ] **Step 2: Review the deliverable by inspection**
+- [ ] **Step 2: Add the GitHub Pages workflow and README**
 
-Read the final HTML, CSS, JavaScript, handout, README, and `git diff --check`. Confirm there are 11 distinct codes, no names in URL codes, no self-draws or duplicate recipients, 11 WhatsApp links with the correct international phone formats, and no phone numbers inside `site/`. Do not send any WhatsApp message.
+Create a workflow triggered by pushes to `master` and `workflow_dispatch`. It checks out the repository, configures Pages, uploads only `site/` with `actions/upload-pages-artifact@v4`, then deploys with `actions/deploy-pages@v4` using `pages: write`, `id-token: write`, and the `github-pages` environment. Document the URL, the deploy workflow, and the static-source privacy limit in `README.md`.
 
-- [ ] **Step 3: Commit the implementation**
+- [ ] **Step 3: Publish the repository and site**
 
-Commit the page, README, and implementation plan updates. Keep `links-whatsapp.html` ignored and untracked.
+Create or use the public GitHub repository `vitdias/amigo-oculto-natal-2026`, push the implementation to `master`, and wait for the Pages workflow to complete. The public repository contains the page and draw mapping but not the WhatsApp handout or phone numbers.
+
+- [ ] **Step 4: Inspect final deliverables and commit**
+
+Read the final HTML, CSS, JavaScript, workflow, handout, README, and `git diff --check`. Confirm there are 11 distinct codes, no names in the query codes, no self-draws or duplicate recipients, 11 WhatsApp links with correct international phone formats, and no phone numbers inside `site/`. Do not send any WhatsApp message. Commit all public files and documentation, keeping `links-whatsapp.html` ignored and untracked.
