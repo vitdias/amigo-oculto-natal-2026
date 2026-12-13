@@ -19,23 +19,23 @@
 - Create: site/assets/papai-noel.webp
 - Create: site/assets/papai-noel-poster.png
 
-- [ ] **Step 1: Add the accessible page structure**
+- [x] **Step 1: Add the accessible page structure**
 
 Create a Portuguese page with a semantic main, a Christmas greeting, a short prompt, a button labeled “Revelar meu amigo oculto”, an initially hidden result region with aria-live="polite", and a friendly invalid-link message. Load styles.css and app.js with relative paths so the page works under a GitHub Pages project path.
 
-- [ ] **Step 2: Crop and mask the Santa animation**
+- [x] **Step 2: Crop and mask the Santa animation**
 
 Use the provided docs/assets/TwerkSanta_Video_x3tbmu.mp4: crop the central light panel around the Santa (source crop x=320, y=430, width=640, height=640), remove only the connected light background with a flood-fill matte so white parts inside the outlined drawing remain opaque, and encode a transparent animated WebP at a compact display size. Save the first clean frame as site/assets/papai-noel-poster.png. The original video remains unchanged.
 
-- [ ] **Step 3: Style the reveal scene**
+- [x] **Step 3: Style the reveal scene**
 
 Use a warm cream background, evergreen and cranberry accents, gentle snow, and responsive spacing. Add a short reveal/confetti state. Under prefers-reduced-motion: reduce, show the poster instead of animated WebP and remove other continuous/transitional animation.
 
-- [ ] **Step 4: Freeze the one-to-one draw and reveal behavior**
+- [x] **Step 4: Freeze the one-to-one draw and reveal behavior**
 
 Use a Fisher–Yates shuffle and repeat until no participant is assigned themselves. Store each participant's drawn recipient with a separate cryptographically random URL-safe code in site/app.js. Read chave with URLSearchParams; keep a matching result hidden until the reveal button is activated, then load the transparent Santa WebP, set the live result text, and trigger the short reveal/confetti animation. Use the static poster for reduced-motion users. Do not start loading the animated asset before the click. An absent or invalid code shows the friendly error and no result. Do not put phone numbers in site/.
 
-### Task 2: Prepare private WhatsApp handout and publish
+### Task 2: Prepare private WhatsApp handout and deployment files
 
 **Files:**
 - Create: links-whatsapp.html (local only)
@@ -51,10 +51,18 @@ Create links-whatsapp.html outside site/. For each participant, show their name,
 
 Create a workflow triggered by pushes to master and workflow_dispatch. It checks out the repository, configures Pages, uploads only site/ with actions/upload-pages-artifact@v4, then deploys with actions/deploy-pages@v4 using pages: write, id-token: write, and the github-pages environment. Document the URL, the deploy workflow, and the static-source privacy limit in README.md.
 
-- [ ] **Step 3: Publish the repository and site**
+- [ ] **Step 3: Inspect and commit the deployment files**
 
-Create or use the public GitHub repository vitdias/amigo-oculto-natal-2026, push the implementation to master, and wait for the Pages workflow to complete. The public repository contains the page and draw mapping but not the WhatsApp handout or phone numbers.
+Read the handout, workflow, README, and git diff. Confirm each giver has the correct opaque key and recipient in the handout, the 11 WhatsApp numbers are formatted in international digits, no phone numbers appear under site/, and the handout is ignored and untracked. Do not send any WhatsApp message. Commit the public workflow and README plus .gitignore; keep the handout local and untracked.
 
-- [ ] **Step 4: Inspect final deliverables and commit**
+### Task 3: Publish the site
 
-Read the final HTML, CSS, JavaScript, workflow, handout, README, and git diff --check. Confirm there are 11 distinct codes, no names in the query codes, no self-draws or duplicate recipients, 11 WhatsApp links with correct international phone formats, and no phone numbers inside site/. Do not send any WhatsApp message. Commit all public files and documentation, keeping links-whatsapp.html ignored and untracked.
+**Files:** No source files change during publication.
+
+- [ ] **Step 1: Publish the public repository**
+
+Create the public GitHub repository vitdias/amigo-oculto-natal-2026 if it does not exist, push master to it, and configure GitHub Pages to use GitHub Actions.
+
+- [ ] **Step 2: Confirm the deployment**
+
+Wait for the Pages workflow to finish successfully and confirm the public reveal page opens at https://vitdias.github.io/amigo-oculto-natal-2026/. Do not send WhatsApp messages.
