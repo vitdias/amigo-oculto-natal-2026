@@ -43,15 +43,15 @@ Use a Fisher–Yates shuffle and repeat until no participant is assigned themsel
 - Create: README.md
 - Create: .github/workflows/deploy-pages.yml
 
-- [ ] **Step 1: Create the private handout**
+- [x] **Step 1: Create the private handout**
 
 Create links-whatsapp.html outside site/. For each participant, show their name, a wa.me link using a digits-only international number, and a prefilled Portuguese message containing the public reveal URL https://vitdias.github.io/amigo-oculto-natal-2026/ plus that participant's individual ?chave= code. Use 55 for Brazilian numbers and 1 for Vitor Americano. Add /links-whatsapp.html to .gitignore before saving the file. The user opens each conversation and sends manually; no message is sent automatically.
 
-- [ ] **Step 2: Add the GitHub Pages workflow and README**
+- [x] **Step 2: Add the GitHub Pages workflow and README**
 
-Create a workflow triggered by pushes to master and workflow_dispatch. It checks out the repository, configures Pages, uploads only site/ with actions/upload-pages-artifact@v4, then deploys with actions/deploy-pages@v4 using pages: write, id-token: write, and the github-pages environment. Document the URL, the deploy workflow, and the static-source privacy limit in README.md.
+Create a workflow triggered by pushes to master and workflow_dispatch. It checks out the repository, configures Pages, uploads only site/ with actions/upload-pages-artifact@v5, then deploys with actions/deploy-pages@v5 using pages: write, id-token: write, and the github-pages environment. Document the URL, the deploy workflow, and the static-source privacy limit in README.md.
 
-- [ ] **Step 3: Inspect and commit the deployment files**
+- [x] **Step 3: Inspect and commit the deployment files**
 
 Read the handout, workflow, README, and git diff. Confirm each giver has the correct opaque key and recipient in the handout, the 11 WhatsApp numbers are formatted in international digits, no phone numbers appear under site/, and the handout is ignored and untracked. Do not send any WhatsApp message. Commit the public workflow and README plus .gitignore; keep the handout local and untracked.
 
