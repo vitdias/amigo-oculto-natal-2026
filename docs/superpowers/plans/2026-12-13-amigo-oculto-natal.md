@@ -59,10 +59,10 @@ Read the handout, workflow, README, and git diff. Confirm each giver has the cor
 
 **Files:** No source files change during publication.
 
-- [ ] **Step 1: Publish the public repository**
+- [x] **Step 1: Publish the public repository**
 
 Create the public GitHub repository vitdias/amigo-oculto-natal-2026 if it does not exist, push master to it, and configure GitHub Pages to use GitHub Actions.
 
-- [ ] **Step 2: Confirm the deployment**
+- [x] **Step 2: Confirm the deployment**
 
 Wait for the Pages workflow to finish successfully and confirm the public reveal page opens at https://vitdias.github.io/amigo-oculto-natal-2026/. Do not send WhatsApp messages.
