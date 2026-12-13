@@ -73,11 +73,11 @@ Wait for the Pages workflow to finish successfully and confirm the public reveal
 - Modify: site/app.js
 - Modify: links-whatsapp.html (local only)
 
-- [ ] **Step 1: Replace all 11 draws with a fresh 12-person derangement**
+- [x] **Step 1: Replace all 11 draws with a fresh 12-person derangement**
 
 Use the roster exactly as supplied in the latest message, including Janete (mãe Gisele), and display the two Vitors as “Vitor” and “Vitor 🇺🇸”. Generate a fresh one-to-one shuffle with no self-draws and 12 new cryptographically random URL-safe keys. Replace the complete public mapping in site/app.js.
 
-- [ ] **Step 2: Rebuild the local WhatsApp handout**
+- [x] **Step 2: Rebuild the local WhatsApp handout**
 
 Keep links-whatsapp.html ignored and local. Add Janete’s number as digits-only international format 5521972854399, regenerate the 12 wa.me links from the new keys, and keep the existing manually-sent Portuguese message format. Do not send any message.
 

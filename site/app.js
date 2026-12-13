@@ -2,17 +2,18 @@
 
 // Chaves opacas geradas com fonte criptográfica; a associação é pública por ser um site estático.
 const drawsByKey = Object.freeze({
-  "2aVGKjUmU3aMLmE7txxeEQpw": Object.freeze({ giver: "Enza", recipient: "Juliana" }),
-  "xtrqd82STb-j8XWuMCt8Cb3L": Object.freeze({ giver: "Juliana", recipient: "Renato" }),
-  "P_CYl-u6Jm8-Y1PGng2Z5U_P": Object.freeze({ giver: "Vitor Brasileiro", recipient: "Marcinha" }),
-  "gw4A-2ga4_SLPVQd_lEU5y0K": Object.freeze({ giver: "Raisa", recipient: "Lourdes" }),
-  "ZlxV9xTcRcrZB7uG3D1FMCX8": Object.freeze({ giver: "Marcinha", recipient: "Vitor Brasileiro" }),
-  "ltGn2MGFpKduZhkFhtGaE7Sn": Object.freeze({ giver: "Hely", recipient: "Vitor Americano" }),
-  "c3wTrD5CX6m2bi9JIPia9VyJ": Object.freeze({ giver: "Gisele", recipient: "Raisa" }),
-  "QcrnX9PUxb2nG4wKf3o9OM4T": Object.freeze({ giver: "Lourdes", recipient: "Hely" }),
-  "8Xl-rmYZA6J5xC3kSwrRqXod": Object.freeze({ giver: "Vitor Americano", recipient: "Enza" }),
-  "Q1opj8KgmgauGgn8y09-oa3W": Object.freeze({ giver: "Rosângela", recipient: "Gisele" }),
-  "Qi9HTppzBi72jHpol7oYQGNv": Object.freeze({ giver: "Renato", recipient: "Rosângela" })
+  "JS4-lKCFkaZaKggpL-FrhlZL": Object.freeze({ giver: "Enza", recipient: "Lourdes" }),
+  "_DZJaKQf55fbZt4KoMsI7EHg": Object.freeze({ giver: "Juliana", recipient: "Vitor 🇺🇸" }),
+  "57vmC7zByiNmMk2zpN0Bt3Kz": Object.freeze({ giver: "Vitor", recipient: "Janete (mãe Gisele)" }),
+  "CF-ok2JOoRgSL-a7H5ffK2yQ": Object.freeze({ giver: "Raisa", recipient: "Gisele" }),
+  "cPvcnmlHzBmF1YUlHuPSJYwu": Object.freeze({ giver: "Marcinha", recipient: "Enza" }),
+  "2tcLmZcgl_aUTqfeGhPj9uu7": Object.freeze({ giver: "Hely", recipient: "Marcinha" }),
+  "-RgmpzIpd54WcA4nqGjQIIjP": Object.freeze({ giver: "Gisele", recipient: "Juliana" }),
+  "4kY9ALNddj6CiXwZdKrFFz06": Object.freeze({ giver: "Lourdes", recipient: "Raisa" }),
+  "TcjqB-YAlRkvv-xAbAqOlaMk": Object.freeze({ giver: "Vitor 🇺🇸", recipient: "Rosângela" }),
+  "9GUKot1yq4ihoTIePoshdy3K": Object.freeze({ giver: "Rosângela", recipient: "Vitor" }),
+  "5FtsV-w0wIyVEkvMtpPcfPGb": Object.freeze({ giver: "Renato", recipient: "Hely" }),
+  "CGg05M1be8tUC9mfVCxZZiUh": Object.freeze({ giver: "Janete (mãe Gisele)", recipient: "Renato" })
 });
 
 const revealCard = document.querySelector("#reveal-card");
