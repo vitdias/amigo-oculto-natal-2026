@@ -81,6 +81,6 @@ Use the roster exactly as supplied in the latest message, including Janete (mãe
 
 Keep links-whatsapp.html ignored and local. Add Janete’s number as digits-only international format 5521972854399, regenerate the 12 wa.me links from the new keys, and keep the existing manually-sent Portuguese message format. Do not send any message.
 
-- [ ] **Step 3: Review and publish the updated draw**
+- [x] **Step 3: Review and publish the updated draw**
 
 Manually compare all 12 keys, giver names, recipients, and phone numbers between site/app.js and links-whatsapp.html. Confirm each participant appears once as giver and recipient, no one draws themselves, and the handout remains ignored. Commit and push the public mapping and plan; wait for the Pages deployment to succeed and confirm the live page and animation assets return HTTP 200.
