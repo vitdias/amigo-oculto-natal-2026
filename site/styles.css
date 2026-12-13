@@ -7,7 +7,7 @@
   --cranberry: #a83e4b;
   --cranberry-deep: #84303b;
   --ink: #253c34;
-  --muted: #718077;
+  --muted: #5b6c61;
   --gold: #d8a955;
 }
 
@@ -303,7 +303,7 @@ h1 span {
 }
 
 .reveal-button:focus-visible {
-  outline: 3px solid var(--gold);
+  outline: 3px solid #73561f;
   outline-offset: 5px;
 }
 
@@ -343,14 +343,14 @@ h1 span {
 
 .little-note {
   margin: 24px 0 0;
-  color: #9b9d8e;
+  color: #62695d;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.88rem;
   font-style: italic;
 }
 
 .page-footer {
-  color: #778276;
+  color: #5b695e;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.84rem;
   font-style: italic;
