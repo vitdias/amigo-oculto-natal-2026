@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f0df">
+    <meta name="description" content="Uma surpresa de Natal espera por você. Abra seu presente e descubra seu amigo oculto.">
+    <title>Amigo oculto de Natal 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="page-shell">
+      <header class="masthead" aria-label="Amigo oculto de Natal 2026">
+        <span class="masthead-star" aria-hidden="true">✳</span>
+        <span>Amigo oculto <strong>Natal 2026</strong></span>
+      </header>
+
+      <main class="reveal-card" id="reveal-card">
+        <div class="confetti" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <figure class="scene" id="scene" aria-hidden="true">
+          <div class="present" id="present">
+            <span class="gift-glow"></span>
+            <span class="gift-box"></span>
+            <span class="gift-lid"></span>
+            <span class="gift-bow gift-bow-left"></span>
+            <span class="gift-bow gift-bow-right"></span>
+          </div>
+          <img class="santa-visual" id="santa-visual" alt="" hidden decoding="async">
+        </figure>
+
+        <div class="card-copy">
+          <p class="eyebrow">Uma surpresa espera por você</p>
+          <h1>Feliz Natal!<br><span>Quem será?</span></h1>
+          <p class="intro" id="intro">Seu presente está quase abrindo. Toque no botão e descubra quem você tirou.</p>
+
+          <p class="notice" id="invalid-message" role="status" hidden>
+            Este link não parece estar certinho. Peça à pessoa que organizou o sorteio para enviar seu link novamente.
+          </p>
+
+          <button class="reveal-button" id="reveal-button" type="button" hidden>
+            <span class="button-label">Revelar meu amigo oculto</span>
+            <span class="button-sparkle" aria-hidden="true">✦</span>
+          </button>
+
+          <section class="result" id="result" aria-live="polite" aria-atomic="true" hidden>
+            <p class="result-label">Seu amigo oculto é</p>
+            <p class="result-name" id="result-name"></p>
+          </section>
+
+          <p class="little-note" id="little-note">Pode abrir com calma. A magia está guardada aqui.</p>
+        </div>
+      </main>
+
+      <footer class="page-footer">Feito com carinho e um pouquinho de magia <span aria-hidden="true">♥</span></footer>
+    </div>
+  </body>
+</html>
